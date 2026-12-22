@@ -47,11 +47,6 @@
 
 <br/><br/>
 
-
-<img src="https://capsule-render.vercel.app/api?type=soft&height=40&color=94c749&text=Tech%20Stack&fontSize=18&fontColor=E7F0D9" width="100%" alt="Tech Stack" />
-
-
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,html,css,sass,tailwind,materialui,bootstrap,figma,redux,jest,docker,git,gitlab,jenkins,githubactions,nodejs,npm,vscode&theme=dark&perline=8" alt="Tech stack" />
